@@ -1,0 +1,9 @@
+target/
+*.class
+*.iml
+.idea/
+.DS_Store
+*.log
+target/screenshots/
+target/cucumber-reports/
+target/logs/
